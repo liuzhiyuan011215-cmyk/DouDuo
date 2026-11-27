@@ -1,3 +1,5 @@
+> ⚠️ **오픈소스 포크 안내**: 이 저장소는 [81199000/DouDuo](https://github.com/81199000/DouDuo)의 포크이며, 원본 코드와 아래 README는 원작자의 것입니다. **제가 기여한 부분**: 원작자 저장소에 병합된 [PR #3](https://github.com/81199000/DouDuo/pull/3)(v1.3.10 · 배속 고정·백그라운드 재생·라이브 선택 목록)과 [PR #5](https://github.com/81199000/DouDuo/pull/5)(v1.3.13 · 배속 전환 때 소리가 끊기지 않는 오디오 엔진). 설치 파일은 [원작자 Releases](https://github.com/81199000/DouDuo/releases)에 있습니다.
+
 # DouDuo
 
 一个**适配 iPhone Duo（折叠屏）/ iPad / 横屏的第三方抖音客户端**，界面和播放全部原生（SwiftUI + AVPlayer，VLC 兜底）。
@@ -39,7 +41,7 @@
 
 iOS / iPadOS **17.0 及以上**。DouDuo 不在 App Store（第三方客户端过不了审核），需要**自己签名安装**。以下方式任选一种：
 
-先到 [Releases](../../releases/latest) 下载最新的 `DouDuo-x.y.z-unsigned.ipa`。
+先到 [Releases](https://github.com/81199000/DouDuo/releases/latest) 下载最新的 `DouDuo-x.y.z-unsigned.ipa`。
 
 ### 方式一：爱思助手（Windows / Mac，最简单）
 
