@@ -1,4 +1,4 @@
-> ⚠️ **오픈소스 포크 안내**: 이 저장소는 [81199000/DouDuo](https://github.com/81199000/DouDuo)의 포크이며, 원본 코드와 아래 README는 원작자의 것입니다. **제가 기여한 부분**: 원작자 저장소에 병합된 [PR #3](https://github.com/81199000/DouDuo/pull/3)(v1.3.10 · 배속 고정·백그라운드 재생·라이브 선택 목록)과 [PR #5](https://github.com/81199000/DouDuo/pull/5)(v1.3.13 · 배속 전환 때 소리가 끊기지 않는 오디오 엔진). 설치 파일은 [원작자 Releases](https://github.com/81199000/DouDuo/releases)에 있습니다.
+> ⚠️ **오픈소스 포크 안내**: 이 저장소는 [81199000/DouDuo](https://github.com/81199000/DouDuo)의 포크이며, 원본 코드와 아래 README는 원작자의 것입니다. **제가 기여한 부분**: 원작자 저장소에 병합된 [PR #3](https://github.com/81199000/DouDuo/pull/3)(v1.3.10 · 배속 고정·백그라운드 재생·라이브 선택 목록)과 [PR #5](https://github.com/81199000/DouDuo/pull/5)(v1.3.13 · 배속을 바꿀 때 소리가 끊기지 않는 오디오 엔진). 설치 파일은 [원작자 Releases](https://github.com/81199000/DouDuo/releases)에 있습니다.
 
 # DouDuo
 
